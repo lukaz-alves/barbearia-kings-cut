@@ -67,14 +67,15 @@ Acesse a pasta do projeto pelo seu servidor local (ex.: http://localhost/barbear
 
 📸 Preview
 ### Tela de Login
-![Tela de Login](src/screenshots/tela%20de%20login.jpg)
+<img width="1600" height="756" alt="tela de login" src="https://github.com/user-attachments/assets/d3d0590b-11ad-4909-a5a8-4e2dfae9195d" />
 
 ### Tela de Cadastro
-![Tela de Cadastro](src/screenshots/tela%20de%20cadastro.jpg)
+<img width="1919" height="946" alt="Captura de tela 2026-12-09 172945" src="https://github.com/user-attachments/assets/d9de0098-0969-4f09-b12c-c3a737c83c19" />
 
 ### Dashboard e Agendamentos
-![Dashboard](src/screenshots/dashboard.jpg)
-![Agendamento](src/screenshots/tela%20de%20agendamento.jpg)
+<img width="1913" height="946" alt="Captura de tela 2026-12-09 171804" src="https://github.com/user-attachments/assets/777b7d0d-5197-4ec1-b012-95cdda30c4c5" />
+
+<img width="1600" height="752" alt="agendar horario" src="https://github.com/user-attachments/assets/2b128c62-1753-47c5-afc9-c93a9614808c" />
 
 📄 Licença
 Este projeto possui arquivo de licença (LICENSE) no repositório.
