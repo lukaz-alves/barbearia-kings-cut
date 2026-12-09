@@ -66,7 +66,15 @@ Inicie o servidor e abra no navegador:
 Acesse a pasta do projeto pelo seu servidor local (ex.: http://localhost/barbearia-kings-cut/login.php ou dashboard.php).
 
 📸 Preview
-(Adicione aqui capturas de tela das telas de login, cadastro e dashboard.php para destacar o visual do projeto.)
+### Tela de Login
+![Tela de Login](src/screenshots/tela%20de%20login.jpg)
+
+### Tela de Cadastro
+![Tela de Cadastro](src/screenshots/tela%20de%20cadastro.jpg)
+
+### Dashboard e Agendamentos
+![Dashboard](src/screenshots/dashboard.jpg)
+![Agendamento](src/screenshots/tela%20de%20agendamento.jpg)
 
 📄 Licença
 Este projeto possui arquivo de licença (LICENSE) no repositório.
