@@ -34,15 +34,14 @@ barbearia-kings-cut/
 ├── recebe_cadastro.php # Processamento do cadastro no back-end
 ├── recebe_login.php    # Autenticação e criação de sessão
 └── LICENSE             # Licença do repositório
-
-🗄️ Estrutura do Banco de Dados
+```
+## 🗄️ Estrutura do Banco de Dados
 O arquivo barbearia.sql cria o banco barbearia com duas tabelas:
 
 usuarios: id, nome, email, senha.
-
 agendamentos: id, cliente, servico, data_agendada, horario, valor, id_usuario, com índice único em (data_agendada, horario).
 
-🚀 Como Executar Localmente
+## 🚀 Como Executar Localmente
 Pré-requisitos
 Ambiente local com PHP e MySQL/MariaDB (ex.: XAMPP, WAMP, Laragon ou servidor PHP local).
 
@@ -50,31 +49,32 @@ Passo a passo
 Clone o repositório:
 
 Bash
-git clone [https://github.com/lukaz-alves/barbearia-kings-cut.git](https://github.com/lukaz-alves/barbearia-kings-cut.git)
+- **git clone [https://github.com/lukaz-alves/barbearia-kings-cut.git](https://github.com/lukaz-alves/barbearia-kings-cut.git)
 Importe o banco de dados:
 
-Crie o banco barbearia no MySQL/MariaDB (via phpMyAdmin ou linha de comando).
+- Crie o banco barbearia no MySQL/MariaDB (via phpMyAdmin ou linha de comando).
 
-Importe o arquivo barbearia.sql para gerar as tabelas usuarios e agendamentos.
+- Importe o arquivo barbearia.sql para gerar as tabelas usuarios e agendamentos.
 
-Configure a conexão (conexao.php):
+- Configure a conexão (conexao.php):
 
-Ajuste host, usuário, senha e nome do banco conforme a sua configuração local.
+- A juste host, usuário, senha e nome do banco conforme a sua configuração local.
 
-Inicie o servidor e abra no navegador:
+- Inicie o servidor e abra no navegador:
 
-Acesse a pasta do projeto pelo seu servidor local (ex.: http://localhost/barbearia-kings-cut/login.php ou dashboard.php).
+- Acesse a pasta do projeto pelo seu servidor local (ex.: http://localhost/barbearia-kings-cut/login.php ou dashboard.php).
 
-📸 Preview
+## 📸 Preview
 ### Tela de Login
-<img width="1600" height="756" alt="tela de login" src="https://github.com/user-attachments/assets/d3d0590b-11ad-4909-a5a8-4e2dfae9195d" />
+<img width="1600" height="756" alt="tela de login" src="https://github.com/user-attachments/assets/d3cba57e-9d69-43e0-89b5-24c895466dbc" />
 
 ### Tela de Cadastro
 <img width="1919" height="946" alt="Captura de tela 2026-12-09 172945" src="https://github.com/user-attachments/assets/d9de0098-0969-4f09-b12c-c3a737c83c19" />
 
-### Dashboard e Agendamentos
+### Dashboard
 <img width="1913" height="946" alt="Captura de tela 2026-12-09 171804" src="https://github.com/user-attachments/assets/777b7d0d-5197-4ec1-b012-95cdda30c4c5" />
 
+### Agendamentos
 <img width="1600" height="752" alt="agendar horario" src="https://github.com/user-attachments/assets/2b128c62-1753-47c5-afc9-c93a9614808c" />
 
 📄 Licença
